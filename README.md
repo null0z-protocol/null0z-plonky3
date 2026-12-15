@@ -8,7 +8,7 @@ This repository is a published copy. Development happens in
 [null0z-protocol/null0z](https://github.com/null0z-protocol/null0z) (`vendor/plonky3`), where issues and pull
 requests go; each release of Null0z publishes this copy and its crates together.
 
-It builds alone: `cargo build --features p3-flock/parallel` at the top of a clone (the prover is written for rayon, which `parallel` turns on).
+It builds alone: `cargo build` at the top of a clone.
 
 ## What changed from Plonky3
 
